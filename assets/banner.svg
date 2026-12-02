@@ -1,18 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-label="Ruwan Wijerathna - Full-Stack and AI Systems Engineer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="0.55" stop-color="#6b21a8"/>
-      <stop offset="1" stop-color="#111827"/>
+      <stop offset="0" stop-color="#0d1117">
+        <animate attributeName="stop-color" values="#0d1117;#17102b;#0d1117" dur="12s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#6b21a8">
+        <animate attributeName="stop-color" values="#6b21a8;#4c1d95;#7e22ce;#6b21a8" dur="12s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#111827">
+        <animate attributeName="stop-color" values="#111827;#1e1b4b;#111827" dur="12s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="35%" r="65%">
-      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="0" stop-color="#c4b5fd" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0">
+        <animate attributeName="stop-opacity" values="0;0.12;0" dur="7s" repeatCount="indefinite"/>
+      </stop>
     </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <rect width="1200" height="210" fill="url(#bg)"/>
   <rect width="1200" height="210" fill="url(#glow)"/>
-  <path d="M0 176 C210 128 355 210 560 160 C780 106 980 190 1200 134 L1200 210 L0 210 Z" fill="#0d1117" fill-opacity="0.55"/>
+  <rect x="-360" y="0" width="260" height="210" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" from="-360" to="1360" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M0 176 C210 128 355 210 560 160 C780 106 980 190 1200 134 L1200 210 L0 210 Z" fill="#0d1117" fill-opacity="0.55">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 176 C210 128 355 210 560 160 C780 106 980 190 1200 134 L1200 210 L0 210 Z;M0 164 C210 190 355 122 560 170 C780 206 980 110 1200 156 L1200 210 L0 210 Z;M0 176 C210 128 355 210 560 160 C780 106 980 190 1200 134 L1200 210 L0 210 Z"/>
+  </path>
   <text x="600" y="105" text-anchor="middle" fill="#ffffff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="52" font-weight="700">Ruwan Wijerathna</text>
   <text x="600" y="150" text-anchor="middle" fill="#d8b4fe" font-family="JetBrains Mono,Consolas,monospace" font-size="18">Full-Stack &amp; AI Systems Engineer</text>
 </svg>
